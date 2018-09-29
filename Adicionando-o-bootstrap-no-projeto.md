@@ -5,4 +5,4 @@ Para termos total controle dos arquivos css do bootstrap, precisamos instalar o 
 - Instalação do **nodejs** e **sass**. 
 <br>- Para a compilar os arquivos é preciso instalar o **nodejs** na sua máquina. [link para donwload aqui](https://nodejs.org/en/)
 <br>- Após instalar o **nodejs** é preciso também instalar o **sass**. [link para instalação aqui](https://sass-lang.com/install)
-- Feito isso, 
+- Compilando os arquivos sass 
