@@ -7,7 +7,7 @@ Para termos total controle dos arquivos css do bootstrap, precisamos instalar o 
 <br>- Após instalar o **nodejs** é preciso também instalar o **sass**. [link para instalação aqui](https://sass-lang.com/install)
 <br>**OBS: verifique se deu certo a instalação com os comandos " _node --version_ " e " _npm --version_ "**
 - Compilando os arquivos sass 
-<br>- No diretório do projeto, entre na pasta **arquivos-bootstrap** execute o comando  **" sass --watch node_modules/bootstrap/scss:../src/main/webapp/resources/bootstrap/ "**. Isso significa que o sass irá "assistir" qualquer mudança que acontecer nos arquivos do diretório node_modules/bootstrap/scss, caso haja, o sass coloca os arquivos compilados no diretório /src/main/webapp/resources/bootstrap/ do projeto.
+<br>- No diretório do projeto, entre na pasta **arquivos-bootstrap** execute o comando  **" sass node_modules/bootstrap/scss:../src/main/webapp/resources/bootstrap/ "**. Isso significa que o sass irá colocar os arquivos compilados no diretório /src/main/webapp/resources/bootstrap/ do projeto.
 <br>No entanto, isso não nos impede de criar arquivos css para estilizações específicas.
 
 
